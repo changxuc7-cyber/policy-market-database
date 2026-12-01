@@ -1,13 +1,14 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-11-30T16:54:17+08:00",
+  "generated_at": "2026-12-02T00:30:41+08:00",
   "source_label": "权威碳政策",
-  "source_count": 3,
+  "source_count": 4,
   "sources": [
+    "国务院/中国政府网",
     "国家发展改革委",
     "国家能源局",
     "生态环境部"
   ],
-  "policy_count": 70,
+  "policy_count": 71,
   "mode": "live-carbon-filtered",
   "topics": [
     "全国碳市场",
@@ -18,6 +19,41 @@ window.LIVE_POLICY_META = {
   ]
 };
 window.LIVE_POLICIES = [
+  {
+    "id": 726444250671,
+    "date": "2026-11-29",
+    "title": "“坚持‘双碳’引领，推动全面绿色转型”，2026年经济工作八大重点任务之一。",
+    "doc": "",
+    "publisher": "国务院/中国政府网",
+    "category": "双碳/碳排放管理",
+    "status": "有效",
+    "market": "双碳政策",
+    "summary": "“坚持‘双碳’引领，推动全面绿色转型”，2026年经济工作八大重点任务之一。",
+    "source_url": "https://www.gov.cn/zhengce/202611/content_7087544.htm",
+    "source_agency": "国务院/中国政府网",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "发电",
+      "钢铁",
+      "水泥",
+      "能源"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
   {
     "id": 195211062567,
     "date": "2026-11-27",
