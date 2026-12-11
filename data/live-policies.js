@@ -1,5 +1,5 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-12-10T22:47:14+08:00",
+  "generated_at": "2026-12-11T23:37:50+08:00",
   "source_label": "权威碳政策",
   "source_count": 4,
   "sources": [
@@ -8,7 +8,7 @@ window.LIVE_POLICY_META = {
     "国家能源局",
     "生态环境部"
   ],
-  "policy_count": 70,
+  "policy_count": 69,
   "mode": "live-carbon-filtered",
   "topics": [
     "全国碳市场",
@@ -65,40 +65,6 @@ window.LIVE_POLICIES = [
     "market": "绿电/绿证",
     "summary": "国家能源网",
     "source_url": "https://www.nea.gov.cn/20261127/c054112853d04c629c25bc1e998f5ee3/c.html",
-    "source_agency": "国家能源局",
-    "scope": [
-      "全国"
-    ],
-    "industries": [
-      "发电",
-      "能源",
-      "电力"
-    ],
-    "parameters": [
-      [
-        "结构化状态",
-        "待后续提取关键参数"
-      ]
-    ],
-    "compliance": [
-      [
-        "执行节点",
-        "待后续提取履约节点"
-      ]
-    ],
-    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
-  },
-  {
-    "id": 993887394508,
-    "date": "2026-11-27",
-    "title": "全球最大绿电交易市场开市",
-    "doc": "国办发〔2026〕4号",
-    "publisher": "国家能源局",
-    "category": "绿电绿证",
-    "status": "有效",
-    "market": "绿电/绿证",
-    "summary": "国家能源网",
-    "source_url": "https://www.nea.gov.cn/20261127/89e23276b17f44e298657122d55723b1/c.html",
     "source_agency": "国家能源局",
     "scope": [
       "全国"
