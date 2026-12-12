@@ -1,5 +1,5 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-12-11T23:37:50+08:00",
+  "generated_at": "2026-12-12T23:01:25+08:00",
   "source_label": "权威碳政策",
   "source_count": 4,
   "sources": [
@@ -8,7 +8,7 @@ window.LIVE_POLICY_META = {
     "国家能源局",
     "生态环境部"
   ],
-  "policy_count": 69,
+  "policy_count": 68,
   "mode": "live-carbon-filtered",
   "topics": [
     "全国碳市场",
@@ -200,41 +200,6 @@ window.LIVE_POLICIES = [
     "market": "CCER",
     "summary": "一图读懂 | 《温室气体自愿减排项目方法学 更新造林碳汇（CCER-14-006-V01）》",
     "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202611/t20261109_1185832.shtml",
-    "source_agency": "生态环境部",
-    "scope": [
-      "全国"
-    ],
-    "industries": [
-      "交通",
-      "农业",
-      "林业",
-      "能源"
-    ],
-    "parameters": [
-      [
-        "结构化状态",
-        "待后续提取关键参数"
-      ]
-    ],
-    "compliance": [
-      [
-        "执行节点",
-        "待后续提取履约节点"
-      ]
-    ],
-    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
-  },
-  {
-    "id": 216164998163,
-    "date": "2026-11-09",
-    "title": "一图读懂 | 《温室气体自愿减排项目方法学 乔木林经营碳汇（CCER-13-001-V01）》",
-    "doc": "",
-    "publisher": "生态环境部",
-    "category": "CCER政策",
-    "status": "有效",
-    "market": "CCER",
-    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 乔木林经营碳汇（CCER-13-001-V01）》",
-    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202611/t20261109_1185831.shtml",
     "source_agency": "生态环境部",
     "scope": [
       "全国"
