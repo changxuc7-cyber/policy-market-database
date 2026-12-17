@@ -1,5 +1,5 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-12-16T19:54:21+08:00",
+  "generated_at": "2026-12-17T14:25:57+08:00",
   "source_label": "权威碳政策",
   "source_count": 3,
   "sources": [
@@ -29,6 +29,41 @@ window.LIVE_POLICIES = [
     "market": "CCER",
     "summary": "现予以发布，并就做好《方法学》贯彻执行通知如下",
     "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261216_1189609.html",
+    "source_agency": "生态环境部",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "交通",
+      "农业",
+      "林业",
+      "能源"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
+  {
+    "id": 993547708981,
+    "date": "2026-12-16",
+    "title": "一图读懂 | 温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）",
+    "doc": "",
+    "publisher": "生态环境部",
+    "category": "CCER政策",
+    "status": "有效",
+    "market": "CCER",
+    "summary": "一图读懂 | 温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）",
+    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261216_1189617.shtml",
     "source_agency": "生态环境部",
     "scope": [
       "全国"
@@ -164,41 +199,6 @@ window.LIVE_POLICIES = [
     "market": "CCER",
     "summary": "现予以发布，并就做好《方法学》贯彻执行通知如下",
     "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202611/t20261109_1185815.html",
-    "source_agency": "生态环境部",
-    "scope": [
-      "全国"
-    ],
-    "industries": [
-      "交通",
-      "农业",
-      "林业",
-      "能源"
-    ],
-    "parameters": [
-      [
-        "结构化状态",
-        "待后续提取关键参数"
-      ]
-    ],
-    "compliance": [
-      [
-        "执行节点",
-        "待后续提取履约节点"
-      ]
-    ],
-    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
-  },
-  {
-    "id": 112374872924,
-    "date": "2026-11-09",
-    "title": "一图读懂 | 《温室气体自愿减排项目方法学 更新造林碳汇（CCER-14-006-V01）》",
-    "doc": "",
-    "publisher": "生态环境部",
-    "category": "CCER政策",
-    "status": "有效",
-    "market": "CCER",
-    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 更新造林碳汇（CCER-14-006-V01）》",
-    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202611/t20261109_1185832.shtml",
     "source_agency": "生态环境部",
     "scope": [
       "全国"
