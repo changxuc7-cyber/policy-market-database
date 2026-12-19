@@ -1,5 +1,5 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-12-18T13:48:08+08:00",
+  "generated_at": "2026-12-19T13:39:08+08:00",
   "source_label": "权威碳政策",
   "source_count": 3,
   "sources": [
@@ -7,7 +7,7 @@ window.LIVE_POLICY_META = {
     "国家能源局",
     "生态环境部"
   ],
-  "policy_count": 67,
+  "policy_count": 71,
   "mode": "live-carbon-filtered",
   "topics": [
     "全国碳市场",
@@ -18,6 +18,142 @@ window.LIVE_POLICY_META = {
   ]
 };
 window.LIVE_POLICIES = [
+  {
+    "id": 645953150642,
+    "date": "2026-12-18",
+    "title": "浙江能源监管办召开绿电、绿证及碳市场专题座谈会",
+    "doc": "",
+    "publisher": "国家能源局",
+    "category": "绿电绿证",
+    "status": "有效",
+    "market": "绿电/绿证",
+    "summary": "国家能源网",
+    "source_url": "https://www.nea.gov.cn/20261218/62817e9a697e4647b69d239e741f0ee9/c.html",
+    "source_agency": "国家能源局",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "能源",
+      "电力"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
+  {
+    "id": 745448051972,
+    "date": "2026-12-18",
+    "title": "关于发布《温室气体自愿减排项目方法学 矿山运输用车电动化（CCER—08—001—V01）》的通知",
+    "doc": "环办气候函〔2026〕502号",
+    "publisher": "生态环境部办公厅 交通运输部办公厅",
+    "category": "CCER政策",
+    "status": "有效",
+    "market": "CCER",
+    "summary": "现予以发布，并就做好《方法学》贯彻执行通知如下",
+    "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261218_1190159.html",
+    "source_agency": "生态环境部",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "交通",
+      "农业",
+      "林业",
+      "能源"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
+  {
+    "id": 374489022131,
+    "date": "2026-12-18",
+    "title": "东北能源监管局完善小时级绿电交易机制赋能东北区域绿色低碳转型",
+    "doc": "",
+    "publisher": "国家能源局",
+    "category": "绿电绿证",
+    "status": "有效",
+    "market": "绿电/绿证",
+    "summary": "国家能源网",
+    "source_url": "https://www.nea.gov.cn/20261218/45d313988eb742dba08fe42d7747c42f/c.html",
+    "source_agency": "国家能源局",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "能源",
+      "电力"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
+  {
+    "id": 212722484570,
+    "date": "2026-12-18",
+    "title": "一图读懂 | 《温室气体自愿减排项目方法学 矿山运输用车电动化（CCER—08—001—V01）》",
+    "doc": "",
+    "publisher": "生态环境部",
+    "category": "CCER政策",
+    "status": "有效",
+    "market": "CCER",
+    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 矿山运输用车电动化（CCER—08—001—V01）》",
+    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261218_1190219.shtml",
+    "source_agency": "生态环境部",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "交通",
+      "农业",
+      "林业",
+      "能源"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
   {
     "id": 507295870677,
     "date": "2026-12-16",
