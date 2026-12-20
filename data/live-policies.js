@@ -1,5 +1,5 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-12-19T13:39:08+08:00",
+  "generated_at": "2026-12-20T13:31:40+08:00",
   "source_label": "权威碳政策",
   "source_count": 3,
   "sources": [
