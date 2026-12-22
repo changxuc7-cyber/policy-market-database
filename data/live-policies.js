@@ -1,5 +1,5 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-12-21T14:05:55+08:00",
+  "generated_at": "2026-12-22T14:58:08+08:00",
   "source_label": "权威碳政策",
   "source_count": 3,
   "sources": [
@@ -7,7 +7,7 @@ window.LIVE_POLICY_META = {
     "国家能源局",
     "生态环境部"
   ],
-  "policy_count": 71,
+  "policy_count": 72,
   "mode": "live-carbon-filtered",
   "topics": [
     "全国碳市场",
@@ -19,6 +19,112 @@ window.LIVE_POLICY_META = {
 };
 window.LIVE_POLICIES = [
   {
+    "id": 249134244280,
+    "date": "2026-12-22",
+    "title": "农林剩余物气化制甲醇CCER方法学出台：点草成金，用绿色燃料技术化解秸秆处理难题",
+    "doc": "",
+    "publisher": "生态环境部",
+    "category": "CCER政策",
+    "status": "有效",
+    "market": "CCER",
+    "summary": "农林剩余物气化制甲醇CCER方法学出台：点草成金，用绿色燃料技术化解秸秆处理难题 农林剩余物气化制甲醇CCER方法学出台：点草成金，用绿色燃料技术化解秸秆处理难题 发布时间：2026-12-22 来源：生态环境部 字号： [大] [中] [小] 近日，生态环境部会同国家能源局联合印发《温室气体自愿减排项目方法学 农林剩余物气化制甲醇》（以下简称《方法学》）",
+    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191931.shtml",
+    "source_agency": "生态环境部",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "化工",
+      "交通",
+      "农业",
+      "林业",
+      "能源"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
+  {
+    "id": 245142279729,
+    "date": "2026-12-22",
+    "title": "一图读懂 | 《温室气体自愿减排项目方法学 可再生能源合成氨（CCER—04—001—V01）》",
+    "doc": "",
+    "publisher": "生态环境部",
+    "category": "CCER政策",
+    "status": "有效",
+    "market": "CCER",
+    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 可再生能源合成氨（CCER—04—001—V01）》",
+    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191929.shtml",
+    "source_agency": "生态环境部",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "交通",
+      "农业",
+      "林业",
+      "能源"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
+  {
+    "id": 565810416393,
+    "date": "2026-12-22",
+    "title": "一图读懂 | 《温室气体自愿减排项目方法学 农林剩余物气化耦合绿氢制甲醇（CCER—04—003—V01）》",
+    "doc": "",
+    "publisher": "生态环境部",
+    "category": "CCER政策",
+    "status": "有效",
+    "market": "CCER",
+    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 农林剩余物气化耦合绿氢制甲醇（CCER—04—003—V01）》",
+    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191928.shtml",
+    "source_agency": "生态环境部",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "交通",
+      "农业",
+      "林业",
+      "能源"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
+  {
     "id": 523356369037,
     "date": "2026-12-21",
     "title": "关于发布《温室气体自愿减排项目方法学 可再生能源合成氨（CCER—04—001—V01）》等5项方法学的通知",
@@ -29,6 +135,41 @@ window.LIVE_POLICIES = [
     "market": "CCER",
     "summary": "现予以发布，并就做好《方法学》贯彻执行通知如下",
     "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261218_1190217.html",
+    "source_agency": "生态环境部",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "交通",
+      "农业",
+      "林业",
+      "能源"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
+  {
+    "id": 378896881480,
+    "date": "2026-12-21",
+    "title": "关于发布《温室气体自愿减排项目方法学 低值废塑料化学再生（CCER—05—001—V01）》等2项方法学的通知",
+    "doc": "环办气候函〔2026〕475号",
+    "publisher": "生态环境部办公厅",
+    "category": "CCER政策",
+    "status": "有效",
+    "market": "CCER",
+    "summary": "现予以发布，并就做好《方法学》贯彻执行通知如下",
+    "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261221_1190251.html",
     "source_agency": "生态环境部",
     "scope": [
       "全国"
@@ -188,41 +329,6 @@ window.LIVE_POLICIES = [
     "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
   },
   {
-    "id": 212722484570,
-    "date": "2026-12-18",
-    "title": "一图读懂 | 《温室气体自愿减排项目方法学 矿山运输用车电动化（CCER—08—001—V01）》",
-    "doc": "",
-    "publisher": "生态环境部",
-    "category": "CCER政策",
-    "status": "有效",
-    "market": "CCER",
-    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 矿山运输用车电动化（CCER—08—001—V01）》",
-    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261218_1190219.shtml",
-    "source_agency": "生态环境部",
-    "scope": [
-      "全国"
-    ],
-    "industries": [
-      "交通",
-      "农业",
-      "林业",
-      "能源"
-    ],
-    "parameters": [
-      [
-        "结构化状态",
-        "待后续提取关键参数"
-      ]
-    ],
-    "compliance": [
-      [
-        "执行节点",
-        "待后续提取履约节点"
-      ]
-    ],
-    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
-  },
-  {
     "id": 507295870677,
     "date": "2026-12-16",
     "title": "关于发布《温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）》的通知",
@@ -233,41 +339,6 @@ window.LIVE_POLICIES = [
     "market": "CCER",
     "summary": "现予以发布，并就做好《方法学》贯彻执行通知如下",
     "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261216_1189609.html",
-    "source_agency": "生态环境部",
-    "scope": [
-      "全国"
-    ],
-    "industries": [
-      "交通",
-      "农业",
-      "林业",
-      "能源"
-    ],
-    "parameters": [
-      [
-        "结构化状态",
-        "待后续提取关键参数"
-      ]
-    ],
-    "compliance": [
-      [
-        "执行节点",
-        "待后续提取履约节点"
-      ]
-    ],
-    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
-  },
-  {
-    "id": 993547708981,
-    "date": "2026-12-16",
-    "title": "一图读懂 | 温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）",
-    "doc": "",
-    "publisher": "生态环境部",
-    "category": "CCER政策",
-    "status": "有效",
-    "market": "CCER",
-    "summary": "一图读懂 | 温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）",
-    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261216_1189617.shtml",
     "source_agency": "生态环境部",
     "scope": [
       "全国"
@@ -415,41 +486,6 @@ window.LIVE_POLICIES = [
       "林业",
       "能源",
       "电力"
-    ],
-    "parameters": [
-      [
-        "结构化状态",
-        "待后续提取关键参数"
-      ]
-    ],
-    "compliance": [
-      [
-        "执行节点",
-        "待后续提取履约节点"
-      ]
-    ],
-    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
-  },
-  {
-    "id": 509253439551,
-    "date": "2026-10-10",
-    "title": "关于发布《温室气体自愿减排项目方法学 造林碳汇（CCER—14—001—V02）》的通知",
-    "doc": "环办气候函〔2026〕385号",
-    "publisher": "生态环境部办公厅 国家林草局办公室",
-    "category": "CCER政策",
-    "status": "有效",
-    "market": "CCER",
-    "summary": "现予以发布，并就做好该项方法学贯彻执行通知如下",
-    "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202610/t20261010_1175960.html",
-    "source_agency": "生态环境部",
-    "scope": [
-      "全国"
-    ],
-    "industries": [
-      "交通",
-      "农业",
-      "林业",
-      "能源"
     ],
     "parameters": [
       [
