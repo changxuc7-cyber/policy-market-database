@@ -1,5 +1,5 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-12-22T14:58:08+08:00",
+  "generated_at": "2026-12-23T14:26:14+08:00",
   "source_label": "权威碳政策",
   "source_count": 3,
   "sources": [
@@ -7,7 +7,7 @@ window.LIVE_POLICY_META = {
     "国家能源局",
     "生态环境部"
   ],
-  "policy_count": 72,
+  "policy_count": 73,
   "mode": "live-carbon-filtered",
   "topics": [
     "全国碳市场",
@@ -19,26 +19,64 @@ window.LIVE_POLICY_META = {
 };
 window.LIVE_POLICIES = [
   {
-    "id": 249134244280,
+    "id": 406453736746,
     "date": "2026-12-22",
-    "title": "农林剩余物气化制甲醇CCER方法学出台：点草成金，用绿色燃料技术化解秸秆处理难题",
+    "title": "厨余垃圾集中厌氧处理CCER方法学出台：推进厨余垃圾资源化利用",
     "doc": "",
     "publisher": "生态环境部",
     "category": "CCER政策",
     "status": "有效",
     "market": "CCER",
-    "summary": "农林剩余物气化制甲醇CCER方法学出台：点草成金，用绿色燃料技术化解秸秆处理难题 农林剩余物气化制甲醇CCER方法学出台：点草成金，用绿色燃料技术化解秸秆处理难题 发布时间：2026-12-22 来源：生态环境部 字号： [大] [中] [小] 近日，生态环境部会同国家能源局联合印发《温室气体自愿减排项目方法学 农林剩余物气化制甲醇》（以下简称《方法学》）",
-    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191931.shtml",
+    "summary": "厨余垃圾集中厌氧处理CCER方法学出台：推进厨余垃圾资源化利用 厨余垃圾集中厌氧处理CCER方法学出台：推进厨余垃圾资源化利用 发布时间：2026-12-22 来源：生态环境部 字号： [大] [中] [小] 生态环境部近日发布 《温室气体自愿减排项目方法学 厨余垃圾集中厌氧处理沼气工程》 （以下简称《方法学》），支持符合条件的厨余垃圾集中厌氧处理沼气工程项",
+    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191967.shtml",
     "source_agency": "生态环境部",
     "scope": [
       "全国"
     ],
     "industries": [
+      "发电",
+      "交通",
+      "农业",
+      "林业",
+      "能源"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
+  {
+    "id": 155931762986,
+    "date": "2026-12-22",
+    "title": "低值废塑料化学再生CCER方法学出台：激活废塑料资源化新路径",
+    "doc": "",
+    "publisher": "生态环境部",
+    "category": "CCER政策",
+    "status": "有效",
+    "market": "CCER",
+    "summary": "低值废塑料化学再生CCER方法学出台：激活废塑料资源化新路径 低值废塑料化学再生CCER方法学出台：激活废塑料资源化新路径 发布时间：2026-12-22 来源：生态环境部 字号： [大] [中] [小] 生态环境部近日发布 《温室气体自愿减排项目方法学 低值废塑料化学再生》 （以下简称《方法学》），这是我国固废循环领域首个专门针对低值混杂废塑料化学回收的C",
+    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191969.shtml",
+    "source_agency": "生态环境部",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "石化",
       "化工",
       "交通",
       "农业",
       "林业",
-      "能源"
+      "能源",
+      "电力"
     ],
     "parameters": [
       [
@@ -55,16 +93,16 @@ window.LIVE_POLICIES = [
     "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
   },
   {
-    "id": 245142279729,
+    "id": 426953563573,
     "date": "2026-12-22",
-    "title": "一图读懂 | 《温室气体自愿减排项目方法学 可再生能源合成氨（CCER—04—001—V01）》",
+    "title": "一图读懂 | 《温室气体自愿减排项目方法学 厨余垃圾集中厌氧处理沼气工程（CCER—12—001—V01）》",
     "doc": "",
     "publisher": "生态环境部",
     "category": "CCER政策",
     "status": "有效",
     "market": "CCER",
-    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 可再生能源合成氨（CCER—04—001—V01）》",
-    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191929.shtml",
+    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 厨余垃圾集中厌氧处理沼气工程（CCER—12—001—V01）》",
+    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191968.shtml",
     "source_agency": "生态环境部",
     "scope": [
       "全国"
@@ -90,16 +128,51 @@ window.LIVE_POLICIES = [
     "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
   },
   {
-    "id": 565810416393,
+    "id": 553444388060,
     "date": "2026-12-22",
-    "title": "一图读懂 | 《温室气体自愿减排项目方法学 农林剩余物气化耦合绿氢制甲醇（CCER—04—003—V01）》",
+    "title": "一图读懂 | 《温室气体自愿减排项目方法学 利用废弃油脂生产烃基生物柴油作为燃料使用（CCER—04—004—V01）》",
     "doc": "",
     "publisher": "生态环境部",
     "category": "CCER政策",
     "status": "有效",
     "market": "CCER",
-    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 农林剩余物气化耦合绿氢制甲醇（CCER—04—003—V01）》",
-    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191928.shtml",
+    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 利用废弃油脂生产烃基生物柴油作为燃料使用（CCER—04—004—V01）》",
+    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191964.shtml",
+    "source_agency": "生态环境部",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "交通",
+      "农业",
+      "林业",
+      "能源"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
+  {
+    "id": 944243446173,
+    "date": "2026-12-22",
+    "title": "一图读懂 | 《温室气体自愿减排项目方法学 低值废塑料化学再生（CCER—05—001—V01）》",
+    "doc": "",
+    "publisher": "生态环境部",
+    "category": "CCER政策",
+    "status": "有效",
+    "market": "CCER",
+    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 低值废塑料化学再生（CCER—05—001—V01）》",
+    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191970.shtml",
     "source_agency": "生态环境部",
     "scope": [
       "全国"
@@ -140,6 +213,7 @@ window.LIVE_POLICIES = [
       "全国"
     ],
     "industries": [
+      "化工",
       "交通",
       "农业",
       "林业",
@@ -205,39 +279,6 @@ window.LIVE_POLICIES = [
     "market": "绿电/绿证",
     "summary": "国家能源网",
     "source_url": "https://www.nea.gov.cn/20261221/2073ef25c2764e7c9b175bfb49e8cb81/c.html",
-    "source_agency": "国家能源局",
-    "scope": [
-      "全国"
-    ],
-    "industries": [
-      "能源",
-      "电力"
-    ],
-    "parameters": [
-      [
-        "结构化状态",
-        "待后续提取关键参数"
-      ]
-    ],
-    "compliance": [
-      [
-        "执行节点",
-        "待后续提取履约节点"
-      ]
-    ],
-    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
-  },
-  {
-    "id": 645953150642,
-    "date": "2026-12-18",
-    "title": "浙江能源监管办召开绿电、绿证及碳市场专题座谈会",
-    "doc": "",
-    "publisher": "国家能源局",
-    "category": "绿电绿证",
-    "status": "有效",
-    "market": "绿电/绿证",
-    "summary": "国家能源网",
-    "source_url": "https://www.nea.gov.cn/20261218/62817e9a697e4647b69d239e741f0ee9/c.html",
     "source_agency": "国家能源局",
     "scope": [
       "全国"
