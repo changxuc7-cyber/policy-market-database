@@ -1,5 +1,5 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-12-25T14:49:39+08:00",
+  "generated_at": "2026-12-26T14:31:26+08:00",
   "source_label": "权威碳政策",
   "source_count": 3,
   "sources": [
@@ -7,7 +7,7 @@ window.LIVE_POLICY_META = {
     "国家能源局",
     "生态环境部"
   ],
-  "policy_count": 72,
+  "policy_count": 71,
   "mode": "live-carbon-filtered",
   "topics": [
     "全国碳市场",
@@ -494,41 +494,6 @@ window.LIVE_POLICIES = [
       "林业",
       "能源",
       "电力"
-    ],
-    "parameters": [
-      [
-        "结构化状态",
-        "待后续提取关键参数"
-      ]
-    ],
-    "compliance": [
-      [
-        "执行节点",
-        "待后续提取履约节点"
-      ]
-    ],
-    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
-  },
-  {
-    "id": 1004952580378,
-    "date": "2026-10-10",
-    "title": "关于发布《温室气体自愿减排项目方法学 红树林营造（CCER—14—002—V02）》的通知",
-    "doc": "环办气候函〔2026〕384号",
-    "publisher": "生态环境部办公厅 自然资源部办公厅",
-    "category": "CCER政策",
-    "status": "有效",
-    "market": "CCER",
-    "summary": "现予以发布，并就做好该项方法学贯彻执行通知如下",
-    "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202610/t20261010_1175958.html",
-    "source_agency": "生态环境部",
-    "scope": [
-      "全国"
-    ],
-    "industries": [
-      "交通",
-      "农业",
-      "林业",
-      "能源"
     ],
     "parameters": [
       [
