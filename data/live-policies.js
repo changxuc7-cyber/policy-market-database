@@ -1,5 +1,5 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-12-26T14:31:26+08:00",
+  "generated_at": "2026-12-27T14:21:28+08:00",
   "source_label": "权威碳政策",
   "source_count": 3,
   "sources": [
@@ -7,7 +7,7 @@ window.LIVE_POLICY_META = {
     "国家能源局",
     "生态环境部"
   ],
-  "policy_count": 71,
+  "policy_count": 70,
   "mode": "live-carbon-filtered",
   "topics": [
     "全国碳市场",
@@ -103,41 +103,6 @@ window.LIVE_POLICIES = [
     "market": "CCER",
     "summary": "一图读懂 | 《温室气体自愿减排项目方法学 厨余垃圾集中厌氧处理沼气工程（CCER—12—001—V01）》",
     "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191968.shtml",
-    "source_agency": "生态环境部",
-    "scope": [
-      "全国"
-    ],
-    "industries": [
-      "交通",
-      "农业",
-      "林业",
-      "能源"
-    ],
-    "parameters": [
-      [
-        "结构化状态",
-        "待后续提取关键参数"
-      ]
-    ],
-    "compliance": [
-      [
-        "执行节点",
-        "待后续提取履约节点"
-      ]
-    ],
-    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
-  },
-  {
-    "id": 553444388060,
-    "date": "2026-12-22",
-    "title": "一图读懂 | 《温室气体自愿减排项目方法学 利用废弃油脂生产烃基生物柴油作为燃料使用（CCER—04—004—V01）》",
-    "doc": "",
-    "publisher": "生态环境部",
-    "category": "CCER政策",
-    "status": "有效",
-    "market": "CCER",
-    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 利用废弃油脂生产烃基生物柴油作为燃料使用（CCER—04—004—V01）》",
-    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191964.shtml",
     "source_agency": "生态环境部",
     "scope": [
       "全国"
