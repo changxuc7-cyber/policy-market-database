@@ -1,5 +1,5 @@
 window.LIVE_POLICY_META = {
-  "generated_at": "2026-12-30T15:03:24+08:00",
+  "generated_at": "2026-12-31T15:07:04+08:00",
   "source_label": "权威碳政策",
   "source_count": 3,
   "sources": [
@@ -18,6 +18,39 @@ window.LIVE_POLICY_META = {
   ]
 };
 window.LIVE_POLICIES = [
+  {
+    "id": 773386606919,
+    "date": "2026-12-31",
+    "title": "健全适应新型能源体系的市场和价格机制",
+    "doc": "",
+    "publisher": "国家能源局",
+    "category": "CCER政策",
+    "status": "有效",
+    "market": "CCER",
+    "summary": "国家能源网",
+    "source_url": "https://www.nea.gov.cn/20261231/076ca1510460445eb0eb12580eb8e234/c.html",
+    "source_agency": "国家能源局",
+    "scope": [
+      "全国"
+    ],
+    "industries": [
+      "能源",
+      "电力"
+    ],
+    "parameters": [
+      [
+        "结构化状态",
+        "待后续提取关键参数"
+      ]
+    ],
+    "compliance": [
+      [
+        "执行节点",
+        "待后续提取履约节点"
+      ]
+    ],
+    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
+  },
   {
     "id": 361249750105,
     "date": "2026-12-30",
@@ -53,22 +86,21 @@ window.LIVE_POLICIES = [
     "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
   },
   {
-    "id": 406453736746,
-    "date": "2026-12-22",
-    "title": "厨余垃圾集中厌氧处理CCER方法学出台：推进厨余垃圾资源化利用",
-    "doc": "",
-    "publisher": "生态环境部",
+    "id": 269257572602,
+    "date": "2026-12-30",
+    "title": "关于公开征集温室气体自愿减排项目方法学建议的函",
+    "doc": "环办便函〔2026〕441号",
+    "publisher": "生态环境部办公厅",
     "category": "CCER政策",
     "status": "有效",
     "market": "CCER",
-    "summary": "厨余垃圾集中厌氧处理CCER方法学出台：推进厨余垃圾资源化利用 厨余垃圾集中厌氧处理CCER方法学出台：推进厨余垃圾资源化利用 发布时间：2026-12-22 来源：生态环境部 字号： [大] [中] [小] 生态环境部近日发布 《温室气体自愿减排项目方法学 厨余垃圾集中厌氧处理沼气工程》 （以下简称《方法学》），支持符合条件的厨余垃圾集中厌氧处理沼气工程项",
-    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191967.shtml",
+    "summary": "一、征集范围 本次方法学建议征集专门面向“能源输配储”“通用节能降碳”“制造业其他”领域",
+    "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261230_1192548.html",
     "source_agency": "生态环境部",
     "scope": [
       "全国"
     ],
     "industries": [
-      "发电",
       "交通",
       "农业",
       "林业",
@@ -111,41 +143,6 @@ window.LIVE_POLICIES = [
       "林业",
       "能源",
       "电力"
-    ],
-    "parameters": [
-      [
-        "结构化状态",
-        "待后续提取关键参数"
-      ]
-    ],
-    "compliance": [
-      [
-        "执行节点",
-        "待后续提取履约节点"
-      ]
-    ],
-    "impact": "政策事实来自权威政府网站；市场影响需结合真实交易数据计算。"
-  },
-  {
-    "id": 426953563573,
-    "date": "2026-12-22",
-    "title": "一图读懂 | 《温室气体自愿减排项目方法学 厨余垃圾集中厌氧处理沼气工程（CCER—12—001—V01）》",
-    "doc": "",
-    "publisher": "生态环境部",
-    "category": "CCER政策",
-    "status": "有效",
-    "market": "CCER",
-    "summary": "一图读懂 | 《温室气体自愿减排项目方法学 厨余垃圾集中厌氧处理沼气工程（CCER—12—001—V01）》",
-    "source_url": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191968.shtml",
-    "source_agency": "生态环境部",
-    "scope": [
-      "全国"
-    ],
-    "industries": [
-      "交通",
-      "农业",
-      "林业",
-      "能源"
     ],
     "parameters": [
       [
